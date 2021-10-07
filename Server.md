@@ -2,7 +2,4 @@ This page is for the server code written in python. As of now, only Alpine Linux
 
 ## Current prototype
 
-The plan for Alpine Linux is to run this in a physical Raspberry pi. 
-
-
-The VM was originally created using QEMU and the aarch64 architecture. 
+The plan for Alpine Linux is to run this server in a physical Raspberry pi. 
