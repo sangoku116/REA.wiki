@@ -1,1 +1,0 @@
-The server's database is created using an SQL file. 
