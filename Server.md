@@ -13,4 +13,6 @@ The current prototype is running Alpine Linux with ZFS on a raspberry pi 4. It h
 
 ## DNS Config
 
+## LDAP Config
+
 ## Wi-Fi Config
