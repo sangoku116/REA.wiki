@@ -10,6 +10,7 @@ Genymotion is the emulator of choice and is available for Linux, Mac and Windows
 
 Clients only need to connect to the wi-fi network and enter the password. They will then receive an IP from the raspberry pi server.
 
+![](https://i.imgur.com/QAJF6HT.png)
+
 ![](https://i.imgur.com/sGWq5hv.png)
 
-![](https://i.imgur.com/QAJF6HT.png)
