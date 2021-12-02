@@ -139,7 +139,7 @@ $TTL 7200
 
 ```
 interface=wlan0
-bridge=br0
+#bridge=br0
 
 # SSID to be used in IEEE 802.11 management frames
 ssid=REA705
@@ -151,7 +151,7 @@ country_code=CA
 # Operation mode (a = IEEE 802.11a (5 GHz), b = IEEE 802.11b (2.4 GHz)
 hw_mode=a
 # Channel number
-channel=7
+channel=36
 # Maximum number of stations allowed
 #max_num_sta=5
 
