@@ -1,4 +1,4 @@
-This page is about the client software which is written in java for android phones.
+This page is about mobile clients connecting to the website.
 
 ## Virtual Environment
 
